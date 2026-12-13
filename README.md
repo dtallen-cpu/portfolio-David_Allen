@@ -4,7 +4,7 @@ David Allens portfolio showing academic projects.
 ### Education 
 B.S in Resource Economics, Graduated may 2026
 
-M.S in Data Analytics and Computational social siences
+M.S in Data Analytics and Computational social sciences Projected(May 2027) 
 
 ### Projects 
 My First project that I will continue to research, is a spatial data analysis project on how public transit effects life expectancy.
